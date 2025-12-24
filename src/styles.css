@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(#74ebd5,#acb6e5);
+    color: #333;
+}
+
+#app {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.493);
+    width: 300px;
+    transition: all 0.3s ease;
+}
+
+#app h1 {
+    text-align: center;
+    counter-reset: rgb(162, 248, 1);
+}
+
+#taskInput {
+    width: 93%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#addTaskButton {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #74ebd5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#addTaskButton:hover {
+    background-color: #67d8c2;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-button {
+    background-color: #ff6b6b;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s ease;
+}
+
+.task-button.undo {
+    background-color: #1dd1a1;
+    color : #fff
+}
+
+.task-button.undo :hover {
+    background-color: #1dd1a1;
+    color : #fff
+}
+
+.task-button.completed {
+    background-color: #ff6b6b;
+    color : #fff
+}
+
+.task-button.completed :hover {
+    background-color: #1dd1a1;
+    color : #fff
+}
+
+@media (max-width: 400px) {
+    #app {
+        width: 90%;
+    }
+}
